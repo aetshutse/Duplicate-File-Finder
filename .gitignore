@@ -1,4 +1,17 @@
+# NetBeans / Ant build outputs
 /Duplicate File Finder/nbproject/private/
 /Duplicate File Finder/build/
 /Duplicate File Finder/dist/
+
+# Runtime logs, quarantine state, and serialized local settings
+/logs/
+/quarantine/
+/Duplicate File Finder/logs/
+/Duplicate File Finder/quarantine/
+/Duplicate File Finder/config/settings.ser
+
+# Editor / diagram temporary backups
+*.bkp
+
+# Demo media
 /Duplicate File Finder/DFF-Video-Demo/Project_Demo.mp4
